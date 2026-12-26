@@ -1,0 +1,36 @@
+---
+title: "Week 4: Projections and Linear Independence"
+weekNumber: 4
+days:
+  - date: "2026-09-22"
+    events:
+      - name: LEC 7
+        type: lecture
+        title: Projections
+        recording: https://leccap.engin.umich.edu/leccap/player/r/iTspdc
+        reading: https://notes.eecs245.org/vectors/projecting-onto-a-single-vector/
+        reading_text: Ch. 3.4
+        live_notes: resources/lecture-pdfs/lec07-filled.pdf
+  - date: "2026-09-23"
+    events:
+      - name: LAB 4
+        type: lab
+        title: Orthogonality and Projections
+        problems: /fa26/resources/labs/lab04/
+  - date: "2026-09-24"
+    events:
+      - name: LEC 8
+        type: lecture
+        title: Span
+        recording: https://leccap.engin.umich.edu/leccap/player/r/GmG377
+        reading: https://notes.eecs245.org/linear-independence/span/
+        reading_text: Ch. 4.1
+        reading2: https://notes.eecs245.org/linear-independence/lines-planes-hyperplanes/
+        reading2_text: Ch. 4.4
+        live_notes: resources/lecture-pdfs/lec08-filled.pdf
+  - date: "2026-09-27"
+    events:
+      - name: HW 3
+        type: hw
+        title: <b>Vectors and the Dot Product</b>
+---
