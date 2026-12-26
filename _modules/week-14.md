@@ -12,7 +12,7 @@ days:
         reading_text: Ch. 9.4
         reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/
         reading2_text: Ch. 9.5
-        live_notes: resources/lecture-pdfs/lec23-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec23-filled.pdf
   - date: "2026-12-02"
     events:
       - name: LAB 11
@@ -31,7 +31,7 @@ days:
         reading2_text: Ch. 10.1
         reading3: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
         reading3_text: Ch. 10.2
-        live_notes: resources/lecture-pdfs/lec24-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec24-filled.pdf
   - date: "2026-12-06"
     events:
       - name: HW 10

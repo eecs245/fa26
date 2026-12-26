@@ -14,7 +14,7 @@ days:
         reading2_text: Ch. 10.3
         reading3: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
         reading3_text: Ch. 10.4
-        live_notes: resources/lecture-pdfs/lec25-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec25-filled.pdf
   - date: "2026-12-09"
     events:
       - name: LAB 12
@@ -31,7 +31,7 @@ days:
         reading_text: Ch. 10.4
         reading2: https://notes.eecs245.org/singular-value-decomposition/conclusion/
         reading2_text: Ch. 10.5
-        live_notes: resources/lecture-pdfs/lec26-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec26-filled.pdf
   - date: "2026-12-13"
     events:
       - name: HW 11

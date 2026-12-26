@@ -87,19 +87,18 @@ This course has a math prerequisite and a programming prerequisite.
 
 Here is distribution of letter grades earned in Fall 2025. We expect the distribution to be similar in Fall 2026.
 
-<center><img src="resources/next/fa25-dist.png" alt="Grade Distribution" width="80%"></center>
+<center><img src="/fa26/resources/next/fa25-dist.png" alt="Grade Distribution" width="80%"></center>
 
 This course has 11 weekly homeworks, weekly in-person labs, 2 non-cumulative midterm exams, and a cumulative final exam, which allows you to get back some of the points you lost on the midterms.
 
 We surveyed Fall 2025 students to get a rough sense of the amount of time they spent on each homework.
 
-<center><img src="resources/next/hours_per_week_bar_chart.png" alt="Hours Per Week" width="70%"></center>
+<center><img src="/fa26/resources/next/hours_per_week_bar_chart.png" alt="Hours Per Week" width="70%"></center>
 
 Our target is that the course takes a similar amount of time per week as EECS 203.
 
 ## Course Evaluations
 
-You can find the official end-of-semester course evaluations from Fall 2025 [here](resources/next/fa25-evals.pdf).
 
 ## Logistics
 

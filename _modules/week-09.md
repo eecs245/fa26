@@ -8,7 +8,7 @@ days:
         type: lecture
         title: Inverses; Projecting onto the Column Space
         recording: https://leccap.engin.umich.edu/leccap/player/r/FXT5Zc
-        live_notes: resources/lecture-pdfs/lec15-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec15-filled.pdf
         reading: https://notes.eecs245.org/linear-transformations-and-projections/inverses/
         reading_text: Ch. 6.2
         reading2: https://notes.eecs245.org/linear-transformations-and-projections/projecting-onto-column-space/
@@ -27,7 +27,7 @@ days:
         type: lecture
         title: Projecting onto the Column Space; Regression
         recording: https://leccap.engin.umich.edu/leccap/player/r/7qCAru
-        live_notes: resources/lecture-pdfs/lec16-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec16-filled.pdf
         videos: https://www.youtube.com/watch?v=RH5OVaJOjiY&list=PLEFTQpsm47qQeWokuNgEIryDcVJ9iVQbx
         reading: https://notes.eecs245.org/linear-transformations-and-projections/projecting-onto-column-space/
         reading_text: Ch. 6.3

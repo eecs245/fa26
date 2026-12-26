@@ -216,11 +216,11 @@ Labs and homeworks will both involve writing some Python code in a Jupyter Noteb
 
 There are two ways to access the supplemental Jupyter Notebook:
 
--   **Option 1 (preferred)**: Set up a Jupyter Notebook environment locally, use `git` to clone our [course repository](https://github.com/eecs245/fa26-code/tree/main), and open `labs/lab01/lab01.ipynb`. For instructions on how to do this, see the [Environment Setup](https://eecs245.org/env-setup) page of the course website.
+-   **Option 1 (preferred)**: Set up a Jupyter Notebook environment locally, use `git` to clone our [course repository](https://github.com/eecs245/fa26-code/tree/main), and open `labs/lab01/lab01.ipynb`. For instructions on how to do this, see the [Environment Setup](https://eecs245.org/fa26/env-setup) page of the course website.
 
--   **Option 2**: Click [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Flabs%2Flab01%2Flab01.ipynb&branch=main) to open `lab01.ipynb` on DataHub. Before doing so, read the instructions on the [Environment Setup](https://eecs245.org/env-setup/#option-2-using-the-eecs-245-datahub) page on how to use the DataHub.
+-   **Option 2**: Click [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Flabs%2Flab01%2Flab01.ipynb&branch=main) to open `lab01.ipynb` on DataHub. Before doing so, read the instructions on the [Environment Setup](https://eecs245.org/fa26/env-setup/#option-2-using-the-eecs-245-datahub) page on how to use the DataHub.
 
-Read the Environment Setup section of the course website, [eecs245.org/env-setup](https://eecs245.org/env-setup/), for detailed steps on setting up a local environment on your machine. Take the time to follow the steps under **Option 1: Local Setup**, and let us know if you have any questions.
+Read the Environment Setup section of the course website, [eecs245.org/fa26/env-setup](https://eecs245.org/fa26/env-setup/), for detailed steps on setting up a local environment on your machine. Take the time to follow the steps under **Option 1: Local Setup**, and let us know if you have any questions.
 
 Then, open the notebook `labs/lab01/lab01.ipynb`, read it, and complete the tasks inside. Once you're done, let your TA know that you're ready to be checked off.
 

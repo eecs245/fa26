@@ -8,7 +8,7 @@ days:
         type: lecture
         title: Gradient Descent and Convexity
         recording: https://leccap.engin.umich.edu/leccap/player/r/6Z3J0j
-        live_notes: resources/lecture-pdfs/lec19-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec19-filled.pdf
         reading: https://notes.eecs245.org/gradients/gradient-descent-erm/
         reading_text: Ch. 8.4
         reading2: https://notes.eecs245.org/gradients/convexity/
@@ -25,7 +25,7 @@ days:
         type: lecture
         title: Eigenvalues and Eigenvectors
         recording: https://leccap.engin.umich.edu/leccap/player/r/Tkf8eX
-        live_notes: resources/lecture-pdfs/lec20-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec20-filled.pdf
         reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/eigenvalues-eigenvectors/
         reading_text: Ch. 9.1
         reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/characteristic-polynomial/

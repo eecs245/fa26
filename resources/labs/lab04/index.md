@@ -217,12 +217,12 @@ There are two ways to access the supplemental Jupyter Notebook:
 <ul class="assignment-list" markdown="1" data-item-count="2">
 <li markdown="1">
 
-**Option 1 (preferred)**: Set up a Jupyter Notebook environment locally, use `git` to clone our [course repository](https://github.com/eecs245/fa26-code/tree/main), and open `labs/lab04/lab04.ipynb`. For instructions on how to do this, see the [Environment Setup](https://eecs245.org/env-setup) page of the course website.
+**Option 1 (preferred)**: Set up a Jupyter Notebook environment locally, use `git` to clone our [course repository](https://github.com/eecs245/fa26-code/tree/main), and open `labs/lab04/lab04.ipynb`. For instructions on how to do this, see the [Environment Setup](https://eecs245.org/fa26/env-setup) page of the course website.
 
 </li>
 <li markdown="1">
 
-**Option 2**: Click [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Flabs%2Flab04%2Flab04.ipynb&branch=main) to open `lab04.ipynb` on DataHub. Before doing so, read the instructions on the [Environment Setup](https://eecs245.org/env-setup/#option-2-using-the-eecs-245-datahub) page on how to use the DataHub.
+**Option 2**: Click [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Flabs%2Flab04%2Flab04.ipynb&branch=main) to open `lab04.ipynb` on DataHub. Before doing so, read the instructions on the [Environment Setup](https://eecs245.org/fa26/env-setup/#option-2-using-the-eecs-245-datahub) page on how to use the DataHub.
 
 </li>
 </ul>

@@ -16,7 +16,7 @@ days:
         reading3_text: Ch. 3.1
         reading4: https://notes.eecs245.org/vectors/norms/
         reading4_text: Ch. 3.2
-        live_notes: resources/lecture-pdfs/lec05-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec05-filled.pdf
   - date: "2026-09-16"
     events:
       - name: LAB 3
@@ -33,7 +33,7 @@ days:
         reading_text: Ch. 3.1
         reading2: https://notes.eecs245.org/vectors/dot-product/
         reading2_text: Ch. 3.3
-        live_notes: resources/lecture-pdfs/lec06-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec06-filled.pdf
   - date: "2026-09-20"
     events:
       - name: HW 2

@@ -10,7 +10,7 @@ days:
         recording: https://leccap.engin.umich.edu/leccap/player/r/iTspdc
         reading: https://notes.eecs245.org/vectors/projecting-onto-a-single-vector/
         reading_text: Ch. 3.4
-        live_notes: resources/lecture-pdfs/lec07-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec07-filled.pdf
   - date: "2026-09-23"
     events:
       - name: LAB 4
@@ -27,7 +27,7 @@ days:
         reading_text: Ch. 4.1
         reading2: https://notes.eecs245.org/linear-independence/lines-planes-hyperplanes/
         reading2_text: Ch. 4.4
-        live_notes: resources/lecture-pdfs/lec08-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec08-filled.pdf
   - date: "2026-09-27"
     events:
       - name: HW 3

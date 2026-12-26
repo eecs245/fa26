@@ -17,7 +17,7 @@ days:
     events:
       - name: LEC 14
         type: lecture
-        live_notes: resources/lecture-pdfs/lec14-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec14-filled.pdf
         videos: https://youtube.com/playlist?list=PLEFTQpsm47qSEmQRCtKfN7dj2qg9xzgai&si=l4jfK4UbrG0pBL9Z
         title: Inverses and Linear Transformations
         recording: https://leccap.engin.umich.edu/leccap/player/r/cdyCZq

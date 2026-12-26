@@ -6,7 +6,7 @@ days:
     events:
       - name: LEC 12
         type: lecture
-        live_notes: resources/lecture-pdfs/lec12-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec12-filled.pdf
         title: Rank and Column Space
         recording: https://leccap.engin.umich.edu/leccap/player/r/CBFPLW
         reading: https://notes.eecs245.org/matrices/special-matrices/
@@ -25,7 +25,7 @@ days:
     events:
       - name: LEC 13
         type: lecture
-        live_notes: resources/lecture-pdfs/lec13-filled.pdf
+        live_notes: /fa26/resources/lecture-pdfs/lec13-filled.pdf
         videos: https://www.youtube.com/playlist?list=PLEFTQpsm47qTw4_nsPMtpDG34ugpPlFkx
         title: Null Space and the Rank-Nullity Theorem
         recording: https://leccap.engin.umich.edu/leccap/player/r/grOzS3
